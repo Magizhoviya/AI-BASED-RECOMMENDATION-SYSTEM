@@ -77,3 +77,7 @@ Dataset: Any relevant dataset (e.g., MovieLens, product reviews, course data)
 Development environment: Jupyter Notebook, VS Code, or any preferred IDE
 
 This project is a strong introduction to AI in real-world applications and lays the foundation for deeper exploration into machine learning, data science, and user behavior analysis.
+
+#OUTPUT
+
+<img width="538" height="116" alt="Image" src="https://github.com/user-attachments/assets/5326dbc7-fe80-4a45-8dec-b12c89a88a59" />
